@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Source folder to back up
+# Source folder to back-up
 SOURCE="/var/log/messages"
 
 # Destination folder where backups will be stored
